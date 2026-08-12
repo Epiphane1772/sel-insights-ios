@@ -1,0 +1,420 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		36ADC19A51C6A017E348EE4D /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9372AB61D0B9BC37BD880A2B /* RootView.swift */; };
+		455698B6D7FAD09953CA534F /* NavigationPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EFC71F5A94E50F687D734E1 /* NavigationPolicy.swift */; };
+		6F49AAB31393E8DFCD1ACB0D /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = F06B931E4FFCC810D5CF92CE /* AppConfiguration.swift */; };
+		9912F9BD1F45959568D17BF8 /* WebSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5930C1DD850DE8D78B248BDD /* WebSession.swift */; };
+		B5C03D1D393D9BC0EE632A6E /* NavigationPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC78B2D437325361ACAE25DE /* NavigationPolicyTests.swift */; };
+		C3BAE7E3CA6EFEAD79B4E36A /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886C649F39AF891C6C87EF9A /* WebView.swift */; };
+		E74063335D98349FE1C22D96 /* SELInsightsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 290D73CB5311BD1614929EF6 /* SELInsightsApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B81EDEFAC0AE4AD5BE43BB27 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7B89905274766523F1C8F931 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD359C8BD57F1CD015FAC981;
+			remoteInfo = SELInsights;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		11156928649A71A2394263DC /* SELInsightsTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SELInsightsTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		290D73CB5311BD1614929EF6 /* SELInsightsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SELInsightsApp.swift; sourceTree = "<group>"; };
+		2EFC71F5A94E50F687D734E1 /* NavigationPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationPolicy.swift; sourceTree = "<group>"; };
+		5930C1DD850DE8D78B248BDD /* WebSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSession.swift; sourceTree = "<group>"; };
+		886C649F39AF891C6C87EF9A /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		9372AB61D0B9BC37BD880A2B /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		93C2B2FAE38A0D39BF8D9C8A /* SELInsights.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SELInsights.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC78B2D437325361ACAE25DE /* NavigationPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationPolicyTests.swift; sourceTree = "<group>"; };
+		F06B931E4FFCC810D5CF92CE /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		69A33EEDD054E1700E6A4300 /* SELInsightsTests */ = {
+			isa = PBXGroup;
+			children = (
+				AC78B2D437325361ACAE25DE /* NavigationPolicyTests.swift */,
+			);
+			path = SELInsightsTests;
+			sourceTree = "<group>";
+		};
+		6C2764FC76A9B05E22BF741F = {
+			isa = PBXGroup;
+			children = (
+				EAB30BEF1C0F7A1591AAE73F /* SELInsights */,
+				69A33EEDD054E1700E6A4300 /* SELInsightsTests */,
+				74795299529C7C212C1B6CD5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		74795299529C7C212C1B6CD5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				93C2B2FAE38A0D39BF8D9C8A /* SELInsights.app */,
+				11156928649A71A2394263DC /* SELInsightsTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EAB30BEF1C0F7A1591AAE73F /* SELInsights */ = {
+			isa = PBXGroup;
+			children = (
+				F06B931E4FFCC810D5CF92CE /* AppConfiguration.swift */,
+				2EFC71F5A94E50F687D734E1 /* NavigationPolicy.swift */,
+				9372AB61D0B9BC37BD880A2B /* RootView.swift */,
+				290D73CB5311BD1614929EF6 /* SELInsightsApp.swift */,
+				5930C1DD850DE8D78B248BDD /* WebSession.swift */,
+				886C649F39AF891C6C87EF9A /* WebView.swift */,
+			);
+			path = SELInsights;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AB1F4F6BC5F9A22987E8F484 /* SELInsightsTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B94B651C9F108000DF22D49 /* Build configuration list for PBXNativeTarget "SELInsightsTests" */;
+			buildPhases = (
+				D65D76178F8093651E71F97C /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				66E823FF5D3A549706A2EDA8 /* PBXTargetDependency */,
+			);
+			name = SELInsightsTests;
+			packageProductDependencies = (
+			);
+			productName = SELInsightsTests;
+			productReference = 11156928649A71A2394263DC /* SELInsightsTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AD359C8BD57F1CD015FAC981 /* SELInsights */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 22C657FF6E43BF3D789EEF7B /* Build configuration list for PBXNativeTarget "SELInsights" */;
+			buildPhases = (
+				6ABD32A6D77585532F5EA94F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SELInsights;
+			packageProductDependencies = (
+			);
+			productName = SELInsights;
+			productReference = 93C2B2FAE38A0D39BF8D9C8A /* SELInsights.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7B89905274766523F1C8F931 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					AB1F4F6BC5F9A22987E8F484 = {
+						DevelopmentTeam = "";
+					};
+					AD359C8BD57F1CD015FAC981 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = F3DE84D23139F94297EA64EA /* Build configuration list for PBXProject "SELInsights" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6C2764FC76A9B05E22BF741F;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 74795299529C7C212C1B6CD5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD359C8BD57F1CD015FAC981 /* SELInsights */,
+				AB1F4F6BC5F9A22987E8F484 /* SELInsightsTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6ABD32A6D77585532F5EA94F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6F49AAB31393E8DFCD1ACB0D /* AppConfiguration.swift in Sources */,
+				455698B6D7FAD09953CA534F /* NavigationPolicy.swift in Sources */,
+				36ADC19A51C6A017E348EE4D /* RootView.swift in Sources */,
+				E74063335D98349FE1C22D96 /* SELInsightsApp.swift in Sources */,
+				9912F9BD1F45959568D17BF8 /* WebSession.swift in Sources */,
+				C3BAE7E3CA6EFEAD79B4E36A /* WebView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D65D76178F8093651E71F97C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5C03D1D393D9BC0EE632A6E /* NavigationPolicyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		66E823FF5D3A549706A2EDA8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AD359C8BD57F1CD015FAC981 /* SELInsights */;
+			targetProxy = B81EDEFAC0AE4AD5BE43BB27 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3D5120845CE905C95BF79242 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		4E2636710F72EBE0A1074D55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.selconsulting.selinsights.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SELInsights.app/SELInsights";
+			};
+			name = Release;
+		};
+		6225465B369F981579A89395 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.selconsulting.selinsights.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SELInsights.app/SELInsights";
+			};
+			name = Debug;
+		};
+		7FA57551E6319F010A2D6DDB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SEL Insights";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.selconsulting.selinsights;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		988DAEFED66DFD4C425BFE96 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "SEL Insights";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.selconsulting.selinsights;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BF466BA4014F030D19AAF781 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		22C657FF6E43BF3D789EEF7B /* Build configuration list for PBXNativeTarget "SELInsights" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7FA57551E6319F010A2D6DDB /* Debug */,
+				988DAEFED66DFD4C425BFE96 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3B94B651C9F108000DF22D49 /* Build configuration list for PBXNativeTarget "SELInsightsTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6225465B369F981579A89395 /* Debug */,
+				4E2636710F72EBE0A1074D55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F3DE84D23139F94297EA64EA /* Build configuration list for PBXProject "SELInsights" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D5120845CE905C95BF79242 /* Debug */,
+				BF466BA4014F030D19AAF781 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7B89905274766523F1C8F931 /* Project object */;
+}
